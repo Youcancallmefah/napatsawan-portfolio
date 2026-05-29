@@ -77,7 +77,9 @@ export default function Hero() {
             </a>
             <a
               href="/Resume_napatsawan.pdf"
-              download
+              download="Napatsawan_Sansawas_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-secondary group"
             >
               <Download size={16} />
